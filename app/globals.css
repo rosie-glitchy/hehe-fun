@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+
+  --background: #FCFBFF;
+
+  --foreground: #1B1B1B;
+
+  --purple: #9E6CFF;
+
+  --pink: #FFB8E6;
+
+  --blue: #A8D8FF;
+
+  --mint: #B6FFD9;
+
+  --yellow: #FFE58A;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  background: var(--background);
+
+  color: var(--foreground);
+
+  overflow-x: hidden;
+
+}
+
+*{
+
+  box-sizing:border-box;
+
+}
