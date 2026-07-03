@@ -25,6 +25,9 @@ const oxanium = Oxanium({
 export const metadata: Metadata = {
   title: "hehe.",
   description: "Tiny experiments for bored humans.",
+  icons: {
+    icon: "favicon.ico",
+  }
 };
 
 export default function RootLayout({
@@ -35,7 +38,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${plexMono.variable} ${oxanium.variable}`}
+      className={`${
+        
+        spaceGrotesk.variable} ${plexMono.variable} ${oxanium.variable}`}
     >
       <body>{children}</body>
     </html>
