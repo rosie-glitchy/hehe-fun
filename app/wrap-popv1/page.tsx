@@ -73,59 +73,30 @@ export default function WrapPopPage() {
     <main className="min-h-screen bg-[#FCFBFF] flex items-center justify-center px-6">
 
       <motion.div
-        initial={{
-          opacity: 0,
-          y: 30,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
-        transition={{
-          duration: 0.6,
-        }}
-        className="w-full max-w-xl"
-      >
-
-        {/* Back */}
-
-        <motion.button
-          whileHover={{
-              x:-2,
-          }}
-          whileTap={{
-              scale:.97,
-          }}
-          onClick={() => {
-
-              ui.back();
-
-              window.location.href = "/#experiments";
-
-          }}
-
-          className="
-          mb-12
-
-          inline-flex
-
-          items-center
-
-          gap-2
-
-          text-neutral-500
-
-          transition
-
-          hover:text-violet-500
-          "
-      >
-
-      <ArrowLeft size={18}/>
-
-      Back to Lab
-
-      </motion.button>
+              initial={{
+                opacity: 0,
+                y: 30,
+              }}
+              animate={{
+                opacity: 1,
+                y: 0,
+              }}
+              transition={{
+                duration: 0.6,
+              }}
+              className="w-full max-w-xl"
+            >
+      
+              {/* Back */}
+      
+              <Link
+                href="/#experiments"
+                className="mb-12 inline-flex items-center gap-2 text-neutral-500 transition hover:text-violet-500"
+                onClick={ui.back}
+              >
+                <ArrowLeft size={18} />
+                Back to Lab
+              </Link>
 
         {/* Experiment Number */}
 
@@ -146,7 +117,7 @@ export default function WrapPopPage() {
             fontFamily: "var(--font-space)",
           }}
         >
-          Wrap Pop Version I
+          Wrap Pop
         </h1>
 
           <div className="mb-4 rounded-3xl border border-violet-100 bg-white/70 p-5 shadow-sm backdrop-blur">

@@ -47,7 +47,7 @@ export default function RipplePage() {
 
   return (
     <main className="min-h-screen bg-[#FCFBFF] flex items-center justify-center px-6">
-      <motion.div
+            <motion.div
         initial={{
           opacity: 0,
           y: 30,
@@ -61,16 +61,46 @@ export default function RipplePage() {
         }}
         className="w-full max-w-xl"
       >
+
         {/* Back */}
 
-        <Link
-          href="/#experiments"
-          className="mb-12 inline-flex items-center gap-2 text-neutral-500 transition hover:text-violet-500"
-          onClick={ui.back}
-        >
-          <ArrowLeft size={18} />
-          Back to Lab
-        </Link>
+        <motion.button
+          whileHover={{
+              x:-2,
+          }}
+          whileTap={{
+              scale:.97,
+          }}
+          onClick={() => {
+
+              ui.back();
+
+              window.location.href = "/#experiments";
+
+          }}
+
+          className="
+          mb-12
+
+          inline-flex
+
+          items-center
+
+          gap-2
+
+          text-neutral-500
+
+          transition
+
+          hover:text-violet-500
+          "
+      >
+
+      <ArrowLeft size={18}/>
+
+      Back to Lab
+
+      </motion.button>
 
         {/* Experiment Number */}
 

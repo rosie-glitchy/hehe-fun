@@ -31,7 +31,7 @@ const items = [
     delay: 2.1,
   },
   {
-    emoji: "🧊",
+    emoji: "🌧️",
     size: "text-5xl",
     bottom: "16%",
     left: "10%",
@@ -75,7 +75,7 @@ const items = [
     delay: 2.1,
   },
   {
-    emoji: "🧊",
+    emoji: "🌧️",
     size: "text-4xl",
     bottom: "38%",
     right: "40%",

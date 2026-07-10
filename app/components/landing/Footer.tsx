@@ -337,7 +337,7 @@ export default function Footer() {
 
               <div className="flex items-center justify-between">
 
-                <span>🫧 Wrap Pop Version I</span>
+                <span>🫧 Wrap Pop</span>
 
                 <span className="text-green-500">
                   Live
@@ -347,7 +347,7 @@ export default function Footer() {
 
               <div className="flex items-center justify-between">
 
-                <span>🫧 Wrap Pop Version II</span>
+                <span>🫧 Wrap Pop Plus</span>
 
                 <span className="text-green-500">
                   Live
@@ -369,8 +369,8 @@ export default function Footer() {
 
                 <span>🌧 Rain Window</span>
 
-                <span className="text-amber-500">
-                  Brewing
+                <span className="text-green-500">
+                  Live
                 </span>
 
               </div>
@@ -417,7 +417,7 @@ export default function Footer() {
                 fontFamily: "var(--font-mono)",
               }}
             >
-              LAB BUILD 001.0.0.1
+              LAB BUILD 001.0.0.2
             </p>
 
             <p className="mt-2 text-neutral-400">

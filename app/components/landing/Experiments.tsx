@@ -10,7 +10,7 @@ import {
 const experiments = [
   {
     id: "001",
-    title: "Wrap Pop Version I",
+    title: "Wrap Pop",
     description: "Pop endless bubbles and relax.",
     status: "Playable",
     href: "/wrap-popv1",
@@ -22,7 +22,7 @@ const experiments = [
     description: "Pop and drag endless bubbles and relax.",
     status: "Playable",
     href: "/wrap-popv2",
-    isNew: true,
+    isNew: false,
   },
   {
     id: "003",
@@ -30,15 +30,15 @@ const experiments = [
     description: "Touch and watch the ripples disappear.",
     status: "Playable",
     href: "/ripple",
-    isNew: true,
+    isNew: false,
   },
   {
     id: "004",
-    title: "Rain Window",
-    description: "Coming soon...",
-    status: "Brewing",
-    href: "#",
-    isNew: false,
+    title: "Rain Room",
+    description: "Stay and listen to the rain.",
+    status: "Playable",
+    href: "/rain-room",
+    isNew: true,
   },
   {
     id: "005",

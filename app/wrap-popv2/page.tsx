@@ -89,14 +89,43 @@ export default function WrapPopPage2() {
 
         {/* Back */}
 
-        <Link
-          href="/#experiments"
-          className="mb-12 inline-flex items-center gap-2 text-neutral-500 transition hover:text-violet-500"
-          onClick={ui.back}
-        >
-          <ArrowLeft size={18} />
-          Back to Lab
-        </Link>
+        <motion.button
+          whileHover={{
+              x:-2,
+          }}
+          whileTap={{
+              scale:.97,
+          }}
+          onClick={() => {
+
+              ui.back();
+
+              window.location.href = "/#experiments";
+
+          }}
+
+          className="
+          mb-12
+
+          inline-flex
+
+          items-center
+
+          gap-2
+
+          text-neutral-500
+
+          transition
+
+          hover:text-violet-500
+          "
+      >
+
+      <ArrowLeft size={18}/>
+
+      Back to Lab
+
+      </motion.button>
 
         {/* Experiment Number */}
 

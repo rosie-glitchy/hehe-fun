@@ -110,7 +110,7 @@ export default function Hero() {
           }}
         >
 
-          🧪 LAB 001.0.0.1
+          🧪 LAB 001.0.0.2
 
         </span>
 
